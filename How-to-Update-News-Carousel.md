@@ -1,4 +1,4 @@
-## How to Update News Carousel
+# How to Update News Carousel
 
 Note: The news carousel uses SwiperJS style pack: https://swiperjs.com/get-started
 
