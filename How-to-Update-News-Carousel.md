@@ -1,3 +1,7 @@
+## How to Update News Carousel
+
+Note: The news carousel uses SwiperJS style pack: https://swiperjs.com/get-started
+
 * Edit this html https://github.com/sthdcwebteam/sthdcwebteam.github.io/blob/main/hermantown_news_carousel.html
 * Add the code block below. You can modify width/height to your needs.
 
