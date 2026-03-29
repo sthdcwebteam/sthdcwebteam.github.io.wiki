@@ -1,9 +1,9 @@
 Note: The news carousel uses SwiperJS style pack: https://swiperjs.com/get-started
 
-### Step 1 - edit base html
-* Edit this html https://github.com/sthdcwebteam/sthdcwebteam.github.io/blob/main/hermantown_news_carousel.html
+### Step 1 - Update base html
+Edit this html https://github.com/sthdcwebteam/sthdcwebteam.github.io/blob/main/hermantown_news_carousel.html
 
-### Step 2 - update the iframe
+### Step 2 - Update the iframe
 Add the code block below in app.showit.co. You can modify width/height to your needs.
 
 ```html
